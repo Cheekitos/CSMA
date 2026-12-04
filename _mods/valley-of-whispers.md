@@ -1,0 +1,67 @@
+---
+title: "Valley of Whispers"
+rating: 4.2
+standalone: false
+lowspec_friendly: true
+must_play: false
+platform: "Call of Pripyat"
+engine: ""
+release_date: "2013-05-13"
+short_description: "You play Max, a sarcastic, tired stalker on his last big job before leaving the Zone for good. Beautiful, brand new custom map to discover."
+description: "I'm tired, it's late, i'll write this later. Really cool mod, timeless classic, short, stable, runs with no issues and cool story, go try it out."
+
+gallery_images:
+  - "screenshot01.jpg"
+  - "screenshot02.jpg"
+  - "screenshot03.jpg"
+  - "screenshot04.jpg"
+  - "screenshot05.jpg"
+  - "screenshot06.jpg"
+
+seo_title: "Valley of Whispers - Download & Install Guide | Cheeki’s S.T.A.L.K.E.R. Mods Archive"
+seo_description: "Download Valley of Whispers for S.T.A.L.K.E.R. Call of Pripyat. Complete installation guide, gameplay features, and detailed review on Cheeki’s S.T.A.L.K.E.R. Mods Archive"
+keywords: "S.T.A.L.K.E.R. Valley of Whispers, STALKER Valley of Whispers, S.T.A.L.K.E.R. story mods, STALKER story mods, Call of Pripyat mods, STALKER Call of Pripyat mods, Best STALKER Call of Pripyat mods, best S.T.A.L.K.E.R. mods 2026, best STALKER mods 2025, immersive STALKER mod, best STALKER mod, Cheeki Breeki"
+
+pros:
+  - "New Custom Map"
+  - "Solid Story & Dialogue"
+cons:
+  - "Amateurish dubbing"
+  - "No subtitles"
+  - "Confusing last act"
+
+video: "https://youtu.be/zkT1sUUbmgU"
+download_url: "https://www.moddb.com/mods/valley-of-whisper-improved-version"
+
+links:
+  - label: "Moddb Official Page"
+    url: "https://www.moddb.com/mods/valley-of-whisper-improved-version"
+  - label: "Ap-pro Official Page"
+    url: "https://ap-pro.ru/stuff/zov_pripjati/dolina-shorohov-r97/"
+  - title: "Resources"
+  - label: "Full English Playthrough"
+    url: "https://youtu.be/79bPz7Ot7-o"
+
+mod_creator: "Den-Stash"
+translation_by: "DemosFennec"
+additional_credits: |
+  monk, lexshevtsov (Improved Version)
+---
+
+### Installation Instructions
+
+<div class="space-y-3 mt-4">
+  <div class="flex items-start" style="gap: 0.75rem; margin-bottom: 0.75rem;">
+    <span style="color: #fbbf24 !important; font-weight: bold; font-size: 0.875rem; flex-shrink: 0; line-height: 1.5; min-width: 1.2rem;">1.</span>
+    <div style="flex: 1; line-height: 1.5;">
+      <p style="margin: 0; color: #d1d5db;">This mod is not a standalone and requires a clean install of S.T.A.L.K.E.R.: Call of Pripyat</p>
+    </div>
+  </div>
+
+  <div class="flex items-start" style="gap: 0.75rem; margin-bottom: 0;">
+    <span style="color: #fbbf24 !important; font-weight: bold; font-size: 0.875rem; flex-shrink: 0; line-height: 1.5; min-width: 1.2rem;">2.</span>
+    <div style="flex: 1; line-height: 1.5;">
+      <p style="margin: 0; color: #d1d5db;">Extract mod archive, copy content in your main game folder</p>
+    </div>
+  </div>
+</div>
