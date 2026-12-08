@@ -153,11 +153,12 @@ keywords: "STALKER mods, STALKER story mods, best STALKER mods 2026, STALKER ins
                 {% assign rating = mod.rating %}
                 {% assign full_stars = rating | floor %}
                 {% assign half_star = rating | minus: full_stars %}
+                {% assign next_star = full_stars | plus: 1 %}
                 {% for i in (1..5) %}
                   {% if i <= full_stars %}
                     <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.122-6.545L.487 6.91l6.561-.955L10 0l2.952 5.955 6.561.955-4.757 4.635 1.122 6.545z"/></svg>
-                  {% elsif i == full_stars | plus: 1 and half_star >= 0.5 %}
-                    <svg class="w-4 h-4" viewBox="0 0 20 20"><defs><linearGradient id="halfGrad{{ forloop.parentloop.index }}{{ forloop.index }}" x1="0" x2="100%" y1="0" y2="0"><stop offset="50%" stop-color="#facc15"/><stop offset="50%" stop-color="#4b5563"/></linearGradient></defs><path fill="url(#halfGrad{{ forloop.parentloop.index }}{{ forloop.index }})" d="M10 15l-5.878 3.09 1.122-6.545L.487 6.91l6.561-.955L10 0l2.952 5.955 6.561.955-4.757 4.635 1.122 6.545z"/></svg>
+                  {% elsif i == next_star and half_star >= 0.5 %}
+                    <svg class="w-4 h-4" viewBox="0 0 20 20"><defs><linearGradient id="halfGradH{{ forloop.parentloop.index }}-{{ forloop.index }}" x1="0" x2="100%" y1="0" y2="0"><stop offset="50%" stop-color="#facc15"/><stop offset="50%" stop-color="#4b5563"/></linearGradient></defs><path fill="url(#halfGradH{{ forloop.parentloop.index }}-{{ forloop.index }})" d="M10 15l-5.878 3.09 1.122-6.545L.487 6.91l6.561-.955L10 0l2.952 5.955 6.561.955-4.757 4.635 1.122 6.545z"/></svg>
                   {% else %}
                     <svg class="w-4 h-4 fill-gray-600" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.122-6.545L.487 6.91l6.561-.955L10 0l2.952 5.955 6.561.955-4.757 4.635 1.122 6.545z"/></svg>
                   {% endif %}
@@ -177,11 +178,12 @@ keywords: "STALKER mods, STALKER story mods, best STALKER mods 2026, STALKER ins
                 {% assign rating = mod.rating %}
                 {% assign full_stars = rating | floor %}
                 {% assign half_star = rating | minus: full_stars %}
+                {% assign next_star = full_stars | plus: 1 %}
                 {% for i in (1..5) %}
                   {% if i <= full_stars %}
                     <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.122-6.545L.487 6.91l6.561-.955L10 0l2.952 5.955 6.561.955-4.757 4.635 1.122 6.545z"/></svg>
-                  {% elsif i == full_stars | plus: 1 and half_star >= 0.5 %}
-                    <svg class="w-4 h-4" viewBox="0 0 20 20"><defs><linearGradient id="halfGrad{{ forloop.parentloop.index }}{{ forloop.index }}" x1="0" x2="100%" y1="0" y2="0"><stop offset="50%" stop-color="#facc15"/><stop offset="50%" stop-color="#4b5563"/></linearGradient></defs><path fill="url(#halfGrad{{ forloop.parentloop.index }}{{ forloop.index }})" d="M10 15l-5.878 3.09 1.122-6.545L.487 6.91l6.561-.955L10 0l2.952 5.955 6.561.955-4.757 4.635 1.122 6.545z"/></svg>
+                  {% elsif i == next_star and half_star >= 0.5 %}
+                    <svg class="w-4 h-4" viewBox="0 0 20 20"><defs><linearGradient id="halfGradV{{ forloop.parentloop.index }}-{{ forloop.index }}" x1="0" x2="100%" y1="0" y2="0"><stop offset="50%" stop-color="#facc15"/><stop offset="50%" stop-color="#4b5563"/></linearGradient></defs><path fill="url(#halfGradV{{ forloop.parentloop.index }}-{{ forloop.index }})" d="M10 15l-5.878 3.09 1.122-6.545L.487 6.91l6.561-.955L10 0l2.952 5.955 6.561.955-4.757 4.635 1.122 6.545z"/></svg>
                   {% else %}
                     <svg class="w-4 h-4 fill-gray-600" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.122-6.545L.487 6.91l6.561-.955L10 0l2.952 5.955 6.561.955-4.757 4.635 1.122 6.545z"/></svg>
                   {% endif %}
