@@ -15,8 +15,8 @@ base_games:
         type: regular
         badge: bugfixes
         description: "Huge community effort aimed at fixing bugs, crashes and improving stability without changing the core gameplay and features of the original game."
-        link: "https://www.metacognix.com/files/stlkrsoc/index.html?utm_source=chatgpt.com"
-        link2: "https://www.moddb.com/mods/starter-pack/downloads/zone-reclamation-project-107-r5rc?utm_source=chatgpt.com"
+        link: "https://www.metacognix.com/files/stlkrsoc/index.html"
+        link2: "https://www.moddb.com/mods/starter-pack/downloads/zone-reclamation-project-107-r5rc"
 
       - id: amk
         name: "AMK"

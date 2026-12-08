@@ -4,6 +4,7 @@ title: "Vector of Alienation"
 rating: 4.2
 standalone: true
 lowspec_friendly: true
+must_play: false
 platform: "Shadow of Chernobyl"
 engine: "Oblivion Lost Remake"
 release_date: "2015-07-31"
@@ -19,7 +20,7 @@ gallery_images:
 # SEO ENHANCEMENT SECTION
 seo_title: "Vector of Alienation - Download & Install Guide | Cheeki's S.T.A.L.K.E.R. Mods Archive"
 seo_description: "Download Vector of Alienation for S.T.A.L.K.E.R. Shadow of Chernobyl. Complete installation guide, gameplay features, and detailed review on Cheeki's S.T.A.L.K.E.R. Mods Archive"
-keywords: "S.T.A.L.K.E.R. Vector of Alienation, STALKER Vector of Alienation, S.T.A.L.K.E.R. story mods, STALKER story mods, Shadow of Chernobyl mods, STALKER Shadow of Chernobyl mods, STALKER Best Shadow of Chernobyl mods, S.T.A.L.K.E.R. best mods 2025, best STALKER mods 2025, best STALKER mod, cheeki mods archive, Cheeki Breeki youtube"
+keywords: "S.T.A.L.K.E.R. Vector of Alienation, STALKER Vector of Alienation, S.T.A.L.K.E.R. story mods, STALKER story mods, Shadow of Chernobyl mods, STALKER Shadow of Chernobyl mods, STALKER Best Shadow of Chernobyl mods, S.T.A.L.K.E.R. best mods 2026, best STALKER mods 2026, best STALKER mod, cheeki mods archive, Cheeki Breeki youtube"
 
 # PROS & CONS SECTION
 pros:

@@ -17,7 +17,7 @@ This is one of VIVIENT Team’s finest works, and a must-play classic for fans o
 
 seo_title: "Incubator - Download & Install Guide | Cheeki's S.T.A.L.K.E.R. Mods Archive"
 seo_description: "Download Incubator for S.T.A.L.K.E.R. Call of Pripyat. Complete installation guide, gameplay features, and detailed review on Cheeki's S.T.A.L.K.E.R. Mods Archive"
-keywords: "S.T.A.L.K.E.R. incubator, STALKER incubator, S.T.A.L.K.E.R. story mods, STALKER story mods, Call of Pripyat mods, STALKER Call of Pripyat mods, Best STALKER Call of Pripyat mods, best S.T.A.L.K.E.R. mods 2025, best STALKER mods 2025, immersive STALKER mod, best STALKER mod, Cheeki Breeki"
+keywords: "S.T.A.L.K.E.R. incubator, STALKER incubator, S.T.A.L.K.E.R. story mods, STALKER story mods, Call of Pripyat mods, STALKER Call of Pripyat mods, Best STALKER Call of Pripyat mods, best S.T.A.L.K.E.R. mods 2026, best STALKER mods 2026, immersive STALKER mod, best STALKER mod, Cheeki Breeki"
 
 pros:
   - "Great cinematic cutscenes"

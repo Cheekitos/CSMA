@@ -20,7 +20,7 @@ gallery_images:
 
 seo_title: "Priboi Story - Download & Install Guide | Cheeki's S.T.A.L.K.E.R. Mods Archive"
 seo_description: "Priboi Story for S.T.A.L.K.E.R. Shadow of Chernobyl. Complete installation guide, gameplay features, and detailed review on Cheeki's S.T.A.L.K.E.R. Mods Archive"
-keywords: "S.T.A.L.K.E.R. Priboi Story, STALKER Priboi Story, S.T.A.L.K.E.R. story mods, STALKER story mods, Shadow of Chernobyl mods, STALKER Shadow of Chernobyl mods, Best STALKER Shadow of Chernobyl mods, best S.T.A.L.K.E.R. mods 2025, best STALKER mods 2025, immersive STALKER mod, best STALKER mod, Cheeki Breeki"
+keywords: "S.T.A.L.K.E.R. Priboi Story, STALKER Priboi Story, S.T.A.L.K.E.R. story mods, STALKER story mods, Shadow of Chernobyl mods, STALKER Shadow of Chernobyl mods, Best STALKER Shadow of Chernobyl mods, best S.T.A.L.K.E.R. mods 2026, best STALKER mods 2026, immersive STALKER mod, best STALKER mod, Cheeki Breeki"
 
 pros:
   - "Investigative, free-form gameplay"

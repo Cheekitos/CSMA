@@ -84,13 +84,6 @@
         "@type": "Person",
         "name": "{{ page.mod_creator | default: 'Unknown' }}"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "{{ page.rating }}",
-        "bestRating": "5",
-        "worstRating": "1",
-        "ratingCount": "1"
-      },
       {% if page.release_date %}
       "datePublished": "{{ page.release_date }}",
       {% endif %}
@@ -130,7 +123,6 @@
   <link rel="stylesheet" href="{{ '/assets/css/filters.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/gallery.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/overlays.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/content.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/utilities.css' | relative_url }}">
 </head>
 <body class="bg-gray-900 text-white font-sans p-4{% if page.body_class %} {{ page.body_class }}{% endif %}">

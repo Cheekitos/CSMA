@@ -17,7 +17,7 @@ but packed with a great atmosphere and ideas you won't find anywhere else."
 
 seo_title: "Dollchan 8: Infinity - Download & Install Guide | Cheeki's S.T.A.L.K.E.R. Mods Archive"
 seo_description: "Download Dollchan 8: Infinity for S.T.A.L.K.E.R. Call of Pripyat. Complete installation guide, gameplay features, and detailed review on Cheeki's S.T.A.L.K.E.R. Mods Archive"
-keywords: "S.T.A.L.K.E.R. Dollchan 8: Infinity, STALKER Dollchan 8: Infinity, S.T.A.L.K.E.R. story mods, STALKER story mods, Call of Chernobyl mods, STALKER Call of Chernobyl mods, Best STALKER Call of Chernobyl mods, best S.T.A.L.K.E.R. mods 2025, best STALKER mods 2025, immersive STALKER mod, best STALKER mod, Cheeki Breeki"
+keywords: "S.T.A.L.K.E.R. Dollchan 8: Infinity, STALKER Dollchan 8: Infinity, S.T.A.L.K.E.R. story mods, STALKER story mods, Call of Chernobyl mods, STALKER Call of Chernobyl mods, Best STALKER Call of Chernobyl mods, best S.T.A.L.K.E.R. mods 2026, best STALKER mods 2026, immersive STALKER mod, best STALKER mod, Cheeki Breeki"
 
 pros:
   - "First major story mod on Call of Chernobyl"

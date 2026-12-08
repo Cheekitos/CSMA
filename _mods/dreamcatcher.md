@@ -16,7 +16,7 @@ With a great main plot and engaging side quests, cutscenes, strong atmosphere, n
 
 seo_title: "Dreamcatcher - Download & Install Guide | Cheeki's S.T.A.L.K.E.R. Mods Archive"
 seo_description: "Download Dreamcatcher for S.T.A.L.K.E.R. Call of Pripyat. Complete installation guide, gameplay features, and detailed review on Cheeki's S.T.A.L.K.E.R. Mods Archive"
-keywords: "S.T.A.L.K.E.R. Dreamcatcher, STALKER Dreamcatcher, S.T.A.L.K.E.R. story mods, STALKER story mods, Call of Pripyat mods, STALKER Call of Pripyat mods, Best STALKER Call of Pripyat mods, best S.T.A.L.K.E.R. mods, best STALKER mods 2025, immersive STALKER mod, best STALKER mod, Cheeki Breeki"
+keywords: "S.T.A.L.K.E.R. Dreamcatcher, STALKER Dreamcatcher, S.T.A.L.K.E.R. story mods, STALKER story mods, Call of Pripyat mods, STALKER Call of Pripyat mods, Best STALKER Call of Pripyat mods, best S.T.A.L.K.E.R. mods, best STALKER mods 2026, immersive STALKER mod, best STALKER mod, Cheeki Breeki"
 
 pros:
   - "Atmospheric and immersive"

@@ -20,7 +20,7 @@ gallery_images:
 
 seo_title: "Valley of Whispers - Download & Install Guide | Cheeki’s S.T.A.L.K.E.R. Mods Archive"
 seo_description: "Download Valley of Whispers for S.T.A.L.K.E.R. Call of Pripyat. Complete installation guide, gameplay features, and detailed review on Cheeki’s S.T.A.L.K.E.R. Mods Archive"
-keywords: "S.T.A.L.K.E.R. Valley of Whispers, STALKER Valley of Whispers, S.T.A.L.K.E.R. story mods, STALKER story mods, Call of Pripyat mods, STALKER Call of Pripyat mods, Best STALKER Call of Pripyat mods, best S.T.A.L.K.E.R. mods 2026, best STALKER mods 2025, immersive STALKER mod, best STALKER mod, Cheeki Breeki"
+keywords: "S.T.A.L.K.E.R. Valley of Whispers, STALKER Valley of Whispers, S.T.A.L.K.E.R. story mods, STALKER story mods, Call of Pripyat mods, STALKER Call of Pripyat mods, Best STALKER Call of Pripyat mods, best S.T.A.L.K.E.R. mods 2026, best STALKER mods 2026, immersive STALKER mod, best STALKER mod, Cheeki Breeki"
 
 pros:
   - "New Custom Map"

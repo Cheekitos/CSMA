@@ -12,7 +12,7 @@ description: "Legend Returns is a freeplay-driven S.T.A.L.K.E.R. mod that blends
 
 seo_title: "Legend Returns - Download & Install Guide | Cheeki's S.T.A.L.K.E.R. Mods Archive"
 seo_description: "Download Legend Returns for S.T.A.L.K.E.R. Call of Chernobyl. Complete installation guide, gameplay features, and detailed review on Cheeki's S.T.A.L.K.E.R. Mods Archive"
-keywords: "S.T.A.L.K.E.R. Legend Returns, STALKER Legend Returns, S.T.A.L.K.E.R. story mods, STALKER story mods, Call of Chernobyl mods, STALKER Call of Pripyat mods, Best STALKER Call of Pripyat mods, best S.T.A.L.K.E.R. mods 2025, best STALKER mods 2025, immersive STALKER mod, best STALKER mod, Cheeki Breeki"
+keywords: "S.T.A.L.K.E.R. Legend Returns, STALKER Legend Returns, S.T.A.L.K.E.R. story mods, STALKER story mods, Call of Chernobyl mods, STALKER Call of Pripyat mods, Best STALKER Call of Pripyat mods, best S.T.A.L.K.E.R. mods 2026, best STALKER mods 2026, immersive STALKER mod, best STALKER mod, Cheeki Breeki"
 
 pros:
   - "Multiple factions to play with unique questlines"

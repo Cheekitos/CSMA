@@ -18,7 +18,7 @@ gallery_images:
 
 seo_title: "Path in the Mist - Download & Install Guide | Cheeki’s S.T.A.L.K.E.R. Mods Archive"
 seo_description: "Download Path in the Mist for S.T.A.L.K.E.R. Call of Pripyat. Complete installation guide, gameplay features, and detailed review on Cheeki’s S.T.A.L.K.E.R. Mods Archive"
-keywords: "S.T.A.L.K.E.R. Path in the Mist, STALKER Path in the Mist, S.T.A.L.K.E.R. story mods, STALKER story mods, Call of Pripyat mods, STALKER Call of Pripyat mods, Best STALKER Call of Pripyat mods, best S.T.A.L.K.E.R. mods 2026, best STALKER mods 2025, Путь во мгле, best STALKER mod, Cheeki Breeki"
+keywords: "S.T.A.L.K.E.R. Path in the Mist, STALKER Path in the Mist, S.T.A.L.K.E.R. story mods, STALKER story mods, Call of Pripyat mods, STALKER Call of Pripyat mods, Best STALKER Call of Pripyat mods, best S.T.A.L.K.E.R. mods 2026, best STALKER mods 2026, Путь во мгле, best STALKER mod, Cheeki Breeki"
 
 pros:
   - "Amazing reworked locations"
