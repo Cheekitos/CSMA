@@ -42,6 +42,9 @@ exclude:
   - "*.gem"
   - "*.gemspec"
   - SETUP-INSTRUCTIONS.md
+  - package.json
+  - package-lock.json
+  - tailwind.config.js
 
 # Include settings
 include:

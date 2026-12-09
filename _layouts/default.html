@@ -114,8 +114,6 @@
   }
   </script>
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  
   <!-- CSS Files -->
   <link rel="stylesheet" href="{{ '/assets/css/base.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/layout.css' | relative_url }}">
@@ -124,6 +122,9 @@
   <link rel="stylesheet" href="{{ '/assets/css/gallery.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/overlays.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/utilities.css' | relative_url }}">
+  <!-- Compiled Tailwind (built from _tailwind/input.css, see package.json). Keep last.
+       The onerror is a safety net: if this file ever fails to load, fall back to the Tailwind CDN. -->
+  <link rel="stylesheet" href="{{ '/assets/css/tailwind.css' | relative_url }}" onerror="var s=document.createElement('script');s.src='https://cdn.tailwindcss.com';document.head.appendChild(s);">
 </head>
 <body class="bg-gray-900 text-white font-sans p-4{% if page.body_class %} {{ page.body_class }}{% endif %}">
 <!-- Analytics loaded conditionally via consent management in analytics.js -->
