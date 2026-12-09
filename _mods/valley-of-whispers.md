@@ -7,8 +7,8 @@ must_play: false
 platform: "Call of Pripyat"
 engine: ""
 release_date: "2013-05-13"
-short_description: "You play Max, a sarcastic, tired stalker on his last big job before leaving the Zone for good. Beautiful, brand new custom map to discover."
-description: "I'm tired, it's late, i'll write this later. Really cool mod, timeless classic, short, stable, runs with no issues and cool story, go try it out."
+short_description: "Handcrafted, brand new custom map. You play Max, a tired, sarcastic Stalker ready to retire. Beard has one last job for you before you can leave the Zone for good."
+description: "Discover a brand new map carved out by the Zone after a huge emission. Wide deadly canyons, plateaus, numerous caves and arch-anomalies to carefully explore. <br><br> Beard sends you to find three friends that went missing on their quests to find a rare artifact, the Heart of Oasis. A simple but effective story. No world saving or big conspiracies here, just the Stalker everyday life of sweet talking bandits to not get shot in the back, betrayals and doing what you have to do to survive."
 
 gallery_images:
   - "screenshot01.jpg"
@@ -28,7 +28,7 @@ pros:
 cons:
   - "Amateurish dubbing"
   - "No subtitles"
-  - "Confusing last act"
+  - "Underwhelming last act"
 
 video: "https://youtu.be/zkT1sUUbmgU"
 download_url: "https://www.moddb.com/mods/valley-of-whisper-improved-version"
